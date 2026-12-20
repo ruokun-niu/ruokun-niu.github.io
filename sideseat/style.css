@@ -1,0 +1,19 @@
+:root {
+  color: #2c3d45;
+  background: #faf7ef;
+  font: 17px/1.65 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+body { margin: 0; }
+header { background: #2c3d45; color: #faf7ef; }
+nav, main { max-width: 42rem; margin: auto; padding: 1.25rem; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; }
+nav strong { margin-right: auto; font: bold 1.25rem Georgia, serif; }
+nav a { color: inherit; }
+a { color: #355e56; text-underline-offset: .2em; }
+h1, h2, h3 { line-height: 1.25; font-family: Georgia, "Songti SC", serif; }
+h1, section h2 { font-size: 2rem; }
+h2, h3 { font-size: 1.35rem; margin: 1.75rem 0 .5rem; }
+p { margin: .5rem 0 1.25rem; }
+.contact { background: white; border-left: .25rem solid #b36a5f; padding: 1rem; }
+section { border-top: 1px solid #a68d73; margin: 2.5rem 0; }
